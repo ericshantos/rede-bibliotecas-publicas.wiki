@@ -1,4 +1,4 @@
-Bem-vindo à documentação do Projeto de Rede de Bibliotecas Públicas, uma iniciativa desenvolvida como parte da avaliação A3 da Unidade Curricular de Ambientes Computacionais e Conectividade do curso de Ciências da Computação. Este projeto visa projetar e implementar uma rede de comunicação robusta, escalável e segura que interligue cinco unidades de bibliotecas públicas.
+📚 **Bem-vindo à documentação do Projeto de Rede de Bibliotecas Públicas**, uma iniciativa desenvolvida como parte da avaliação A3 da Unidade Curricular de Ambientes Computacionais e Conectividade do curso de Ciências da Computação 💻. Este projeto visa projetar e implementar uma rede de comunicação robusta, escalável e segura 🔒 que interligue cinco unidades de bibliotecas públicas 🏢📖.
 
-Objetivo do Projeto
-O principal objetivo é desenvolver uma infraestrutura de rede que suporte a conectividade interna e externa de cada biblioteca, proporcionando acesso seguro e eficiente a dispositivos de funcionários e do público. A rede foi planejada para permitir a expansão futura, garantindo que novas unidades ou dispositivos possam ser integrados sem dificuldades.
+🎯 **Objetivo do Projeto**  
+O principal objetivo é desenvolver uma infraestrutura de rede 🌐 que suporte a conectividade interna e externa de cada biblioteca 📲, proporcionando acesso seguro 🔐 e eficiente a dispositivos de funcionários 👩‍💼👨‍💼 e do público 👥. A rede foi planejada para permitir a expansão futura 📈, garantindo que novas unidades ou dispositivos possam ser integrados sem dificuldades 🚀.
